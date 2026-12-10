@@ -1,5 +1,6 @@
 #include <Arduino.h>
 #include <TMCStepper.h>
+#include <maLib.h>
 
 // put function declarations here:
 int myFunction(int, int);
